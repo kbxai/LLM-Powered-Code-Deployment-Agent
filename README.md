@@ -6,7 +6,6 @@ A FastAPI service that turns a one-paragraph brief into a static web app with an
 |---|---|
 | **Live** | [24f2007692-llm-code-deployer.hf.space](https://24f2007692-llm-code-deployer.hf.space/): how it works and the API. Builds need the server secret. |
 | **Stack** | FastAPI, Pydantic, PyGithub and the GitHub REST API, an OpenAI-compatible client (AI Pipe, default model `openai/gpt-4o`) with Gemini as fallback, Docker, Hugging Face Spaces |
-| **Built with** | AI coding tools (Claude Code, Google Antigravity) |
 
 ![The public page of the service](docs/screenshot.png)
 
